@@ -1,0 +1,30 @@
+{
+  "name": "jmc3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "types": "types.d.ts",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "install": "cmake-js compile",
+    "build": "cmake-js rebuild",
+    "configure": "cmake-js configure"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "cmake-js": "^7.4.0"
+  },
+  "dependencies": {
+    "node-addon-api": "^8.5.0"
+  },
+  "binary": {
+    "napi_versions": [
+      8
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "jmc3",
+  "version": "1.0.0",
+  "dependencies": [
+    "spdlog",
+    "podofo",
+    "botan",
+    "cpr",
+    "bshoshany-thread-pool",
+    {
+      "name": "opencv4",
+      "default-features": false,
+      "features": ["jpeg", "png", "webp"]
+    }
+  ]
+}
